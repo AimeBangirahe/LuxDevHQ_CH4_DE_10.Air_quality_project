@@ -1,0 +1,7 @@
+confluent-kafka==2.5.0
+apache-airflow==3.0.6
+cassandra-driver==3.29.1
+python-dateutil==2.9.0.post0
+pytz==2024.1
+simplejson==3.19.2
+
